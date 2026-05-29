@@ -1,0 +1,166 @@
+* {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: rgb(248, 245, 245);
+    --secondary-color: rgb(7, 6, 6);
+    --base-color: rgb(236, 239, 239);
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--base-color);
+}
+
+.main {
+    width: 100%;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav {
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.logo {}
+
+.logo h1 {
+
+    font-weight: 500;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    position: fixed;
+    backdrop-filter: blur(10px);
+    background: transparent;
+    padding: 23px;
+    border-radius: 5rem;
+    z-index: 1000;
+
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-size: 13px;
+    font-weight: 550;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.learnMore {
+    display: flex;
+    background-color: green;
+    border-radius: 0.8rem;
+    color: var(--primary-color);
+    padding: 15px;
+    font-weight: 100;
+    gap: 2px;
+    transition: 0.5s;
+}
+
+.learnMore:hover {
+    cursor: pointer;
+    background-color: rgb(57, 146, 64);
+    transform: scale(1.05);
+}
+
+.learnMore h1 {
+    font-size: 12px;
+}
+
+.smallNav {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    width: 90%;
+    margin: 50px;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.intro h1 {
+    font-size: 120px;
+    font-weight: 200;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.logo1 {
+    background-color: rgb(52, 109, 61);
+    height: 50vh;
+    width: 95%;
+    border-radius: 1rem;
+
+    margin-top: 180px;
+    position: absolute;
+    z-index: -1;
+
+}
+
+.logoMain img {
+    height: 600px;
+    width: 900px;
+
+    margin-top: 90px;
+    border: solid black;
+    border-radius: 2rem;
+    border-width: 15px;
+    transition: 2s;
+    animation-name: logo;
+    clip-path: inset(0px 0px 71px 0px);
+}
+.logoMain {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.trustedMain{
+    display: flex;
+    flex-direction: column;
+
+ 
+}
+.trusted {
+    margin: 40px;
+    
+}
+
+.trustedLogo{
+    font-size: 50px;
+    color: rgb(152, 149, 149);
+    display: flex;
+    justify-content: space-evenly;  
+}
+hr{
+   margin: 40px;
+    
+}
+.benefits h1{
+    margin: 40px;
+    font-size: 50px;
+    font-weight: 300;
+font-family: Arial, Helvetica, sans-serif;}
+.benefits p{
+    margin: 40px;
+}
