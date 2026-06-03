@@ -9,7 +9,6 @@
     --primary-color: rgb(248, 245, 245);
     --secondary-color: rgb(7, 6, 6);
     --base-color: rgb(236, 239, 239);
-
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
@@ -25,19 +24,21 @@ body {
 }
 
 .nav {
+    background-color: var(--base-color);
     width: 100%;
     height: 15vh;
     display: flex;
     justify-content: center;
     align-items: center;
-
-
+    position: relative;
 }
 
-.logo {}
+.logo {
+    z-index: 1000;
+    cursor: pointer;
+}
 
 .logo h1 {
-
     font-weight: 500;
 }
 
@@ -46,13 +47,12 @@ body {
     gap: 25px;
     flex-wrap: wrap;
     justify-content: center;
-    position: fixed;
     backdrop-filter: blur(10px);
     background: transparent;
     padding: 23px;
     border-radius: 5rem;
     z-index: 1000;
-
+    position: fixed;
 }
 
 .navbar a {
@@ -72,6 +72,7 @@ body {
     font-weight: 100;
     gap: 2px;
     transition: 0.5s;
+    z-index: 1000;
 }
 
 .learnMore:hover {
@@ -110,57 +111,256 @@ body {
     height: 50vh;
     width: 95%;
     border-radius: 1rem;
-
-    margin-top: 180px;
     position: absolute;
     z-index: -1;
-
 }
 
-.logoMain img {
+#heroDesk {
+    z-index: -1;
     height: 600px;
     width: 900px;
-
-    margin-top: 90px;
     border: solid black;
     border-radius: 2rem;
     border-width: 15px;
     transition: 2s;
-    animation-name: logo;
+    transform: translateY(70px);
     clip-path: inset(0px 0px 71px 0px);
 }
+
 .logoMain {
     width: 100%;
     display: flex;
-    align-items: center;
+    align-items: end;
     justify-content: center;
+    height: 70vh;
 }
-.trustedMain{
+
+.trustedMain {
     display: flex;
     flex-direction: column;
-
- 
 }
 .trusted {
     margin: 40px;
-    
 }
-
-.trustedLogo{
+.trustedLogo i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.trustedLogo {
+    margin-top: 50px;
     font-size: 50px;
     color: rgb(152, 149, 149);
-    display: flex;
-    justify-content: space-evenly;  
+   display: grid;
+   justify-content: center;
+   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+
+   gap: 20px;
+
 }
-hr{
-   margin: 40px;
-    
+.trustedMain hr {
+    margin: 40px;
 }
-.benefits h1{
+.benefits h1 {
     margin: 40px;
     font-size: 50px;
     font-weight: 300;
-font-family: Arial, Helvetica, sans-serif;}
-.benefits p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.benefits p {
     margin: 40px;
+}
+
+#hero {
+    display: none;
+}
+
+.mobileNav {
+    display: none;
+}
+
+#cross{
+    display: none;
+}
+#cross.active{
+    display: block;
+}
+.mobileNavbar {
+    position: fixed;
+    height: 70vh;
+    width: 100%;
+    gap: 35px;
+    display: flex;
+    flex-direction: column;
+    top: -100%;
+    background-color: var(--base-color);
+    transition: ease-out 0.5s;
+}
+
+.mobileNavbar a {
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    font-size: 15px;
+}
+
+.mobileNav i {
+    cursor: pointer;
+}
+.mobileNavbar hr {
+    width: 90%;
+    margin-left: 25px;
+}
+
+#mob {
+    margin-top: 30px;
+}
+
+.mobileNavbar.active {
+    top: 13%;
+   
+}
+.learnMore1 {
+    display: flex;
+    background-color: green;
+    border-radius: 0.8rem;
+    color: var(--primary-color);
+    padding: 15px;
+    font-weight: 100;
+    gap: 2px;
+    transition: 0.5s;
+    z-index: 1000;
+    width: 120px;
+    margin-left: 30px;
+}
+
+.learnMore1:hover {
+    cursor: pointer;
+    background-color: rgb(57, 146, 64);
+    transform: scale(1.05);
+}
+.learnMore1 h1 {
+    font-size: 12px;
+}
+.benefitsIntro{
+    margin: 35px;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    justify-content: center;
+}
+.benefitsIntro hr{
+margin-top: 40px;
+margin-bottom: 40px;
+}
+.benefitsIntro i{
+margin-bottom: 20px;
+}
+.benefitsIntro h1{
+font-size: 18px;
+padding-bottom: 15px;
+}
+.benefitsIntro p{
+    font-size: 15px;
+    font-weight: lighter;
+}
+#footer{
+display: flex;
+justify-content: center;
+align-items: center;
+    height: 90px;
+}
+#year{
+    margin-right: 10px;
+}
+@media (max-width:1200px) {
+    #heroDesk {
+        margin-top: 190px;
+        height: 550px;
+        width: 600px;
+    }
+}
+
+@media (max-width:1000px) {
+    .intro h1 {
+        font-size: 100px;
+    }
+}
+
+@media(max-width:900px) {
+    .intro {
+        text-align: center;
+    }
+}
+
+@media(max-width:700px) {
+    .intro {
+        margin-top: 112px;
+    }
+
+    #heroDesk {
+        display: none;
+    }
+
+    #hero {
+        z-index: -1;
+        display: block;
+        height: 500px;
+        width: 330px;
+        border: solid black;
+        border-radius: 2rem;
+        border-width: 15px;
+        transition: 2s;
+        animation-name: logo;
+        clip-path: inset(0px 0px 71px 0px);
+        transform: translateY(70px);
+    }
+
+    .logo1 {
+        height: 40vh;
+    }
+
+    .intro h1 {
+        font-size: 70px;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    .learnMore {
+        display: none;
+    }
+
+    .mobileNav {
+        display: block;
+        margin: 40px;
+        font-size: 30px;
+        z-index: 1000;
+    }
+
+    .nav {
+        position: fixed;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        border-bottom-left-radius: 1rem;
+        border-bottom-right-radius: 1rem;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+    }
+
+    .logo {
+        margin: 19px;
+    }
+
+#bar.active{
+    display: none;
+}
+}
+
+@media(min-width:700px) {
+    .mobileNavbar {
+        display: none;
+    }
 }
